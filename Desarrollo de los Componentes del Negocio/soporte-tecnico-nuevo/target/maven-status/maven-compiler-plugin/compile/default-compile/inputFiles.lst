@@ -1,0 +1,12 @@
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\dto\ClienteRequestDTO.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\dto\SolicitudRequestDTO.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\dto\TecnicoRequestDTO.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\exception\BusinessException.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\exception\GlobalExceptionHandler.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\exception\ResourceNotFoundException.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\model\Cliente.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\model\EstadoSolicitud.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\model\Prioridad.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\model\Solicitud.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\model\Tecnico.java
+C:\Users\soyle\Downloads\Desarrollo de los Componentes del Negocio\soporte-tecnico-nuevo\src\main\java\com\zegel\soporte\SoporteTecnicoNuevoApplication.java
